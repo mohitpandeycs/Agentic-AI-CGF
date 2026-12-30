@@ -1,0 +1,13 @@
+month,region,product,units_sold,revenue
+January,West,Laptop,12,720000
+January,North,Phone,24,480000
+February,West,Laptop,15,900000
+February,South,Phone,20,400000
+March,North,Laptop,10,600000
+March,South,Tablet,18,360000
+April,West,Phone,30,600000
+April,North,Tablet,22,440000
+May,South,Laptop,14,840000
+May,West,Tablet,25,500000
+June,North,Phone,28,560000
+June,South,Tablet,20,400000
